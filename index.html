@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Victor GOLDAS - Portfolio</title>
+
+  <!-- Police pixel art -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"/>
+
+  <!-- Icônes (boîtes d'icônes) -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+
+  <!-- Notre feuille de style -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Effet de flash blanc lors des transitions -->
+<div id="flash"></div>
+
+
+<!-- ⬦ ── ECRAN TITRE : la chambre avec le bureau ── ⬦ -->
+<div class="ecran" id="ecran-titre">
+  <div class="chambre" id="chambre">
+
+    <!-- Calque 1 : mur du fond (étoiles) -->
+    <div class="calque-parallaxe" id="calque-mur" data-profondeur="0.015">
+      <div class="bande-plafond"></div>
+      <div class="etoiles" id="conteneur-etoiles"></div>
+    </div>
+
+    <!-- Calque 2 : fond de la chambre (étagère, livres, affiches) -->
+    <div class="calque-parallaxe" id="calque-fond" data-profondeur="0.04">
+      <div class="etagere"></div>
+
+      <div class="livres">
+        <div class="livre" style="--c:#cc2244;--h:52px"></div>
+        <div class="livre" style="--c:#2244cc;--h:64px"></div>
+        <div class="livre" style="--c:#22aa44;--h:46px"></div>
+        <div class="livre" style="--c:#cc8822;--h:58px"></div>
+        <div class="livre" style="--c:#aa22cc;--h:50px"></div>
+        <div class="livre" style="--c:#22aacc;--h:70px"></div>
+        <div class="livre" style="--c:#cc4422;--h:55px"></div>
+        <div class="livre" style="--c:#2255aa;--h:62px"></div>
+        <div class="livre" style="--c:#44cc22;--h:45px"></div>
+        <div class="livre" style="--c:#aa4422;--h:66px"></div>
+      </div>
+
+      <!-- Affiche gauche (photo pro) -->
+      <div class="affiche affiche-gauche">
+        <div class="affiche-texte">[ VICTOR ]</div>
+      </div>
+
+      <!-- Affiche droite (dessin perso) -->
+      <div class="affiche affiche-droite">
+        <img src="media/dessin.jpg" alt="Dessin manga Valentine" class="affiche-image"/>
+        <div class="affiche-texte" style="color:#5a1a60;font-size:5px">[ ART ]</div>
+      </div>
+    </div>
+
+    <!-- Calque 3 : bureau et objets au premier plan -->
+    <div class="calque-parallaxe" id="calque-milieu" data-profondeur="0.09">
+
+      <!-- Bureau -->
+      <div class="bureau"><div class="bureau-bord"></div></div>
+
+      <!-- Lueur du moniteur (s'allume au boot) -->
+      <div class="lueur-moniteur" id="lueur-moniteur"></div>
+
+      <!-- Le moniteur (cliquable pour démarrer) -->
+      <div class="moniteur" id="moniteur">
+        <div class="ecran-moniteur">
+          <!-- Lignes de boot -->
+          <div class="texte-boot" id="zone-boot"></div>
+          <!-- Ecran "PRESS ANY KEY" -->
+          <div class="ecran-accueil" id="ecran-demarrage">
+            <div class="titre-jeu">PORTFOLIO<br>v2.0</div>
+            <div class="nom-joueur">VICTOR GOLDAS</div>
+            <div class="texte-cligno">&#9658; PRESS ANY KEY &#9668;</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pied et base du moniteur -->
+      <div class="pied-moniteur"></div>
+      <div class="base-moniteur"></div>
+
+      <!-- Clavier -->
+      <div class="clavier">
+        <!-- Rangée 1 -->
+        <div class="touche large2"></div><div class="touche"></div><div class="touche"></div><div class="touche"></div>
+        <div class="touche"></div><div class="touche"></div><div class="touche"></div><div class="touche"></div>
+        <div class="touche"></div><div class="touche"></div><div class="touche"></div><div class="touche"></div><div class="touche large2"></div>
+        <!-- Rangée 2 -->
+        <div class="touche large3"></div><div class="touche"></div><div class="touche"></div><div class="touche"></div>
+        <div class="touche"></div><div class="touche"></div><div class="touche"></div><div class="touche"></div>
+        <div class="touche"></div><div class="touche"></div><div class="touche large3"></div>
+        <!-- Rangée 3 (avec barre espace) -->
+        <div class="touche large3"></div><div class="touche espace"></div>
+        <div class="touche"></div><div class="touche"></div><div class="touche"></div><div class="touche large3"></div>
+      </div>
+
+      <!-- Souris -->
+      <div class="souris"></div>
+
+      <!-- Tasse de café -->
+      <div class="tasse"></div>
+
+      <!-- Vapeur de la tasse -->
+      <div class="vapeur">
+        <div class="vapeur-fil"></div>
+        <div class="vapeur-fil"></div>
+        <div class="vapeur-fil"></div>
+      </div>
+
+      <!-- Post-it sur le moniteur -->
+      <div class="post-it">TODO:<br>faire mon<br>portfolio</div>
+
+      <!-- Lampe de bureau -->
+      <div class="lampe">
+        <div class="lampe-lueur"></div>
+        <div class="lampe-base"></div>
+        <div class="lampe-pied"></div>
+        <div class="lampe-abat"></div>
+      </div>
+
+      <!-- Casque audio (posé sur le moniteur) -->
+      <div class="casque"></div>
+
+      <!-- Plante verte -->
+      <div class="plante">
+        <div class="feuille feuille-1"></div>
+        <div class="feuille feuille-2"></div>
+        <div class="feuille feuille-3"></div>
+        <div class="pot-plante"></div>
+      </div>
+
+    </div><!-- fin calque-milieu -->
+
+  </div><!-- fin chambre -->
+</div><!-- fin ecran-titre -->
+
+
+<!-- ⬦ ── ECRAN MENU : choix des niveaux ── ⬦ -->
+<div class="ecran cache" id="ecran-menu">
+
+  <!-- Fond grille animée -->
+  <div class="fond-grille"></div>
+
+  <div class="contenu-menu">
+
+    <!-- Titres -->
+    <div>
+      <div class="sous-titre">:: PORTFOLIO ::</div>
+      <div class="titre-menu">SELECT LEVEL</div>
+      <div class="nom-menu">VICTOR GOLDAS</div>
+    </div>
+
+    <!-- Barre de stats (score, vies, stage) -->
+    <div class="stats">
+      <div class="stat-item">SCORE<span id="affichage-score">00000</span></div>
+      <div class="stat-item">LIVES<span>
+        <i class='bx bxs-heart icone-vie'></i>
+        <i class='bx bxs-heart icone-vie'></i>
+        <i class='bx bxs-heart icone-vie'></i>
+      </span></div>
+      <div class="stat-item">STAGE<span>01</span></div>
+    </div>
+
+    <!-- Grille des niveaux -->
+    <div class="grille-niveaux">
+
+      <!-- Niveau 1 : À Propos -->
+      <div class="carte-niveau" style="--cc:var(--cyan)" data-niveau="1">
+        <div class="icone-niveau">
+          <svg width="60" height="60" viewBox="0 0 14 14" style="image-rendering:pixelated">
+            <rect x="4" y="0" width="6" height="6" fill="var(--cyan)" opacity=".9"/>
+            <rect x="3" y="6" width="8" height="6" fill="var(--cyan)" opacity=".7"/>
+            <rect x="2" y="10" width="3" height="4" fill="var(--cyan)" opacity=".5"/>
+            <rect x="9" y="10" width="3" height="4" fill="var(--cyan)" opacity=".5"/>
+            <rect x="5" y="2" width="2" height="2" fill="var(--couleur-fond)"/>
+            <rect x="8" y="2" width="2" height="2" fill="var(--couleur-fond)"/>
+          </svg>
+        </div>
+        <div class="numero-niveau">LVL 01</div>
+        <div class="nom-niveau">À PROPOS<br>DE MOI</div>
+      </div>
+
+      <!-- Niveau 2 : Formation -->
+      <div class="carte-niveau" style="--cc:var(--jaune)" data-niveau="2">
+        <div class="icone-niveau">
+          <svg width="60" height="60" viewBox="0 0 14 14" style="image-rendering:pixelated">
+            <rect x="1" y="2" width="12" height="10" fill="none" stroke="var(--jaune)" stroke-width="1.5"/>
+            <rect x="3" y="0" width="2" height="4" fill="var(--jaune)"/>
+            <rect x="9" y="0" width="2" height="4" fill="var(--jaune)"/>
+            <rect x="3" y="6" width="8" height="1" fill="var(--jaune)" opacity=".7"/>
+            <rect x="3" y="8" width="5" height="1" fill="var(--jaune)" opacity=".5"/>
+            <rect x="3" y="10" width="7" height="1" fill="var(--jaune)" opacity=".3"/>
+          </svg>
+        </div>
+        <div class="numero-niveau">LVL 02</div>
+        <div class="nom-niveau">MA<br>FORMATION</div>
+      </div>
+
+      <!-- Niveau 3 : Expériences -->
+      <div class="carte-niveau" style="--cc:var(--rose)" data-niveau="3">
+        <div class="icone-niveau">
+          <svg width="60" height="60" viewBox="0 0 14 14" style="image-rendering:pixelated">
+            <rect x="1" y="9" width="4" height="5" fill="var(--rose)" opacity=".9"/>
+            <rect x="5" y="6" width="4" height="8" fill="var(--rose)" opacity=".7"/>
+            <rect x="9" y="3" width="4" height="11" fill="var(--rose)" opacity=".5"/>
+            <rect x="0" y="2" width="3" height="1" fill="var(--rose)"/>
+            <rect x="1" y="1" width="1" height="3" fill="var(--rose)"/>
+          </svg>
+        </div>
+        <div class="numero-niveau">LVL 03</div>
+        <div class="nom-niveau">MES<br>EXPÉRIENCES</div>
+      </div>
+
+      <!-- Niveau 4 : Compétences -->
+      <div class="carte-niveau" style="--cc:var(--vert)" data-niveau="4">
+        <div class="icone-niveau">
+          <svg width="60" height="60" viewBox="0 0 14 14" style="image-rendering:pixelated">
+            <rect x="0" y="0" width="4" height="4" fill="none" stroke="var(--vert)" stroke-width="1.5"/>
+            <rect x="1" y="1" width="2" height="2" fill="var(--vert)" opacity=".4"/>
+            <rect x="5" y="0" width="4" height="4" fill="none" stroke="var(--vert)" stroke-width="1.5"/>
+            <rect x="6" y="1" width="2" height="2" fill="var(--vert)" opacity=".7"/>
+            <rect x="10" y="0" width="4" height="4" fill="none" stroke="var(--vert)" stroke-width="1.5"/>
+            <rect x="11" y="1" width="2" height="2" fill="var(--vert)"/>
+            <rect x="2" y="5" width="10" height="2" fill="var(--vert)" opacity=".6"/>
+            <rect x="4" y="9" width="6" height="5" fill="var(--vert)" opacity=".4"/>
+          </svg>
+        </div>
+        <div class="numero-niveau">LVL 04</div>
+        <div class="nom-niveau">MES<br>COMPÉTENCES</div>
+      </div>
+
+      <!-- Niveau 5 : Intérêts -->
+      <div class="carte-niveau" style="--cc:var(--violet)" data-niveau="5">
+        <div class="icone-niveau">
+          <svg width="60" height="60" viewBox="0 0 14 14" style="image-rendering:pixelated">
+            <rect x="6" y="0" width="2" height="3" fill="var(--violet)"/>
+            <rect x="10" y="2" width="2" height="3" fill="var(--violet)" opacity=".8"/>
+            <rect x="0" y="2" width="2" height="3" fill="var(--violet)" opacity=".8"/>
+            <rect x="2" y="3" width="10" height="8" fill="none" stroke="var(--violet)" stroke-width="1.5"/>
+            <rect x="5" y="5" width="4" height="4" fill="var(--violet)" opacity=".5"/>
+            <rect x="6" y="6" width="2" height="2" fill="var(--violet)"/>
+          </svg>
+        </div>
+        <div class="numero-niveau">LVL 05</div>
+        <div class="nom-niveau">CENTRES<br>D'INTÉRÊTS</div>
+      </div>
+
+      <!-- Bonus : Contact (pleine largeur) -->
+      <div class="carte-niveau pleine-largeur" style="--cc:var(--orange)" data-niveau="6">
+        <div class="icone-niveau" style="width:44px;height:44px">
+          <svg width="44" height="44" viewBox="0 0 14 14" style="image-rendering:pixelated">
+            <rect x="0" y="2" width="14" height="10" fill="none" stroke="var(--orange)" stroke-width="1.5"/>
+            <polyline points="0,2 7,8 14,2" fill="none" stroke="var(--orange)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div>
+          <div class="numero-niveau" style="margin-bottom:4px">BONUS</div>
+          <div class="nom-niveau">CONTACT !</div>
+        </div>
+      </div>
+
+    </div><!-- fin grille-niveaux -->
+
+    <!-- Invite de navigation clavier -->
+    <div class="invite-navigation">&#9650;&#9660;&#9668;&#9658; NAVIGATE | ENTER / CLIC POUR SÉLECTIONNER</div>
+
+  </div><!-- fin contenu-menu -->
+</div><!-- fin ecran-menu -->
+
+
+<!-- ⬦ ── ECRAN DE CONTENU : s'affiche quand on entre dans un niveau ── ⬦ -->
+<div class="ecran cache" id="ecran-contenu">
+
+  <!-- Barre du haut -->
+  <div class="barre-haut">
+    <button class="bouton-retour" id="bouton-retour">&#9668; MENU</button>
+    <div class="titre-barre"  id="titre-barre">LVL 01</div>
+    <div class="numero-barre" id="numero-barre">01 / 06</div>
+  </div>
+
+  <!-- Zone scrollable qui contient les pages -->
+  <div class="zone-contenu">
+    <div id="page-1" class="page-niveau"></div>
+    <div id="page-2" class="page-niveau"></div>
+    <div id="page-3" class="page-niveau"></div>
+    <div id="page-4" class="page-niveau"></div>
+    <div id="page-5" class="page-niveau"></div>
+    <div id="page-6" class="page-niveau"></div>
+  </div>
+
+</div><!-- fin ecran-contenu -->
+
+
+<!-- ⬦ ── MODAL VIDÉO : aperçu d'un projet sans lien externe ── ⬦ -->
+<div class="modal-video cache" id="modal-video">
+  <div class="modal-video-fond" id="modal-video-fond"></div>
+  <div class="modal-video-boite">
+    <div class="modal-video-entete">
+      <div class="modal-video-titre" id="modal-video-titre">APERÇU PROJET</div>
+      <button class="modal-video-fermer" id="modal-video-fermer">&#10006; FERMER</button>
+    </div>
+    <video class="modal-video-lecteur" id="modal-video-lecteur" controls playsinline></video>
+  </div>
+</div>
+
+
+<!-- Notre JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
